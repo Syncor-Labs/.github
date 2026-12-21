@@ -1,4 +1,4 @@
-![Syncor Labs — Web, mobile and POS systems](./syncor-labs-banner.png)
+![Syncor Labs — Web, mobile and POS systems](../syncor-labs-banner.png)
 
 **Syncor Labs** is a full-stack software company. We build websites, mobile apps and point-of-sale (POS) systems that work together, from the screens people use to the APIs and databases behind them.
 
