@@ -9,10 +9,3 @@
 - **POS systems** — Checkout, receipts, returns, inventory tracking and daily sales reports.
 - **Backend services** — APIs, databases and role-based access for the people who use each system.
 
-## From online order to store pickup
-
-Imagine a shop with one pair of size 42 shoes left. A customer reserves it on the website. The POS system marks that pair as reserved, and a staff member gets a task in the mobile app. When the shoes are ready for pickup, the customer gets a notification.
-
-All three systems share one inventory record, so the shop can avoid selling the same pair twice.
-
-[Explore our repositories →](https://github.com/orgs/Syncor-Labs/repositories)
